@@ -1,4 +1,4 @@
-# Hi 👋 My name is Amr Nabil
+# Hi 👋 My name is Amr Nabel
 
 ## Frontend Engineer (React | Next.js | TypeScript)
 
@@ -11,7 +11,7 @@ I work cross-functionally with product, design, and backend teams across multipl
 - 🌍 I'm based in Cairo, Egypt
 - 🖥️ See my portfolio at [amrnabel.com](https://amrnabel.com)
 - ✉️ You can contact me at [me@amrnabel.com](mailto:me@amrnabel.com)
-- 🚀 I'm currently working on digital-credential platforms at [Cooperation.org]
+- 🚀 I'm currently working on [LinkedTrust]
 - 🎨 I'm learning Web3, DIDs, and Verifiable Credentials
 - 🤝 I'm open to collaborating on Frontend Architecture and Web3 / Identity projects
 
